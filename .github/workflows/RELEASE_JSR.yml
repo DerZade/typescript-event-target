@@ -1,9 +1,9 @@
 name: Publish to JSR
 
 on:
-    push:
-        branches:
-            - master
+    workflow_dispatch:
+    release:
+        types: [published]
 
 jobs:
     publish:
@@ -14,7 +14,7 @@ jobs:
             id-token: write
 
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - name: Publish package
               run: npx jsr publish
