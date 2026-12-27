@@ -34,8 +34,9 @@
   "scripts": {
     "build": "tsdown",
     "lint": "eslint .",
-    "test": "tsd",
-    "fmt": "prettier --write ."
+    "test": "vitest run",
+    "fmt": "prettier --write .",
+    "type-check": "tsc --noEmit"
   },
   "keywords": [
     "event-target",
@@ -55,9 +56,9 @@
     "eslint-plugin-prettier": "^5.5.7",
     "jiti": "^2.7.0",
     "prettier": "^3.10.3",
-    "tsd": "^0.31.2",
     "tsdown": "^0.23.13",
-    "typescript": "^5.7.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   }
 }

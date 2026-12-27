@@ -31,7 +31,7 @@ You can run ESLint by executing `npm run lint`
 
 ## Tests
 
-This project includes some tests via [`tsd`](https://www.npmjs.com/package/tsd). These tests are mainly to ensure that future commits do not break any TS types.
+This project includes some tests via [Vitest](https://vitest.dev/). These tests are mainly to ensure that future commits do not break any TS types.
 
 You can run the tests by executing `npm run test`
 
