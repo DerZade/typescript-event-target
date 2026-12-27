@@ -147,5 +147,5 @@ This package mostly only contains TypeScript definitions. Therefore, it amounts 
 
 |           |      Deflate |        Brotli |      Gzip | Uncompressed |
 | --------- | -----------: | ------------: | --------: | -----------: |
-| ES Module | **92 Bytes** |      95 Bytes | 110 Bytes |    119 Bytes |
-| Common JS |    336 Bytes | **308 Bytes** | 354 Bytes |    599 Bytes |
+| ES Module | **90 Bytes** |      94 Bytes | 108 Bytes |    118 Bytes |
+| Common JS |    138 Bytes | **103 Bytes** | 156 Bytes |    182 Bytes |
