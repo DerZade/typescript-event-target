@@ -36,15 +36,15 @@
   "author": "Jonas Schade <derzade@gmail.com>",
   "license": "MIT",
   "devDependencies": {
-    "@eslint/js": "^9.20.0",
-    "eslint": "^9.20.1",
-    "eslint-config-prettier": "^10.0.1",
-    "eslint-plugin-prettier": "^5.2.3",
-    "jiti": "^2.4.2",
-    "prettier": "^3.5.1",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "jiti": "^2.7.0",
+    "prettier": "^3.10.3",
     "tsd": "^0.31.2",
     "tsup": "^8.3.6",
     "typescript": "^5.7.3",
-    "typescript-eslint": "^8.24.1"
+    "typescript-eslint": "^8.77.0"
   }
 }
