@@ -37,6 +37,6 @@ You can run the tests by executing `npm run test`
 
 ## Building
 
-This project uses [`tsup`](https://www.npmjs.com/package/tsup) as its build system.
+This project uses [`tsdown`](https://www.npmjs.com/package/tsdown) as its build system.
 
 You can build the project by executing `npm run build`

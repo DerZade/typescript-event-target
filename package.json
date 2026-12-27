@@ -1,11 +1,24 @@
 {
   "name": "typescript-event-target",
   "version": "1.1.2",
+  "type": "module",
   "description": "Strictly typed EventTarget that directly extends EventTarget to function as a drop-in replacement. It works with all Event-Types and accounts for basically no additional bundle-size.",
-  "main": "./dist/index.js",
-  "types": "./dist/index.d.ts",
-  "typings": "./dist/index.d.ts",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.cts",
+  "typings": "./dist/index.d.cts",
   "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
   "homepage": "https://github.com/DerZade/typescript-event-target#readme",
   "repository": {
     "type": "git",
@@ -19,7 +32,7 @@
     "email": "derzade@gmail.com"
   },
   "scripts": {
-    "build": "tsup --tsconfig ./tsconfig.json --dts --minify --format cjs,esm ./src/index.ts",
+    "build": "tsdown",
     "lint": "eslint .",
     "test": "tsd",
     "fmt": "prettier --write ."
@@ -43,7 +56,7 @@
     "jiti": "^2.7.0",
     "prettier": "^3.10.3",
     "tsd": "^0.31.2",
-    "tsup": "^8.3.6",
+    "tsdown": "^0.23.13",
     "typescript": "^5.7.3",
     "typescript-eslint": "^8.77.0"
   }
